@@ -1,33 +1,63 @@
-# _Qui suis-je ?_
+# 👋 Who are we?
 
-![Présence Discord](https://lanyard.cnrad.dev/api/844556280874270750?theme=dark&animated=true&borderRadius=20px)
+![Discord Presence](https://lanyard.cnrad.dev/api/844556280874270750?theme=dark&animated=true&borderRadius=20px)
 
-> - 👋 Salut, moi c'est **beta** (**@legentilbeta**), j'ai 15 ans.
-> - 💻 Je développe en **JavaScript**, **HTML** et **CSS**.
-> - 🌱 J'essaie d'apprendre le **C#**, le **C++** et **TypeScript**.
+> - 👋 Hey! We're **beta** (`@legentilbeta`) and **cqzrg**.
+> - 💻 We share this GitHub account and work together on our projects.
+> - 🤝 **cqzrg is my friend**, and I help him with his projects, partly because he is banned from GitHub.
 
-## 📫 Comment me contacter
+## 💻 Our skills & technologies
 
-- Discord : **`legentilbeta`**
-- **Issues GitHub** : je les regarde, mais je réponds parfois lentement.
+### 🧑 beta
 
-## 📊 Stats GitHub
+**Languages & technologies:**
+- JavaScript
+- Node.js
+- HTML
+- CSS
 
-![Stats GitHub de legentilbeta](https://github-readme-stats.vercel.app/api?username=legentilbeta&show_icons=true&theme=tokyonight&hide=issues)
+**Currently learning:**
+- C#
+- C++
+- TypeScript
 
-![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=legentilbeta&layout=compact&theme=tokyonight)
+**Tools:**
 
-### 🛠️ Ce que j'utilise / j'apprends
+[![beta's Skills](https://skillicons.dev/icons?i=vscode,js,nodejs,html,css,ts,cs,cpp,git,github,discord&perline=5)](https://skillicons.dev)
 
-[![Mes compétences](https://skillicons.dev/icons?i=vscode,js,html,css,ts,cs,cpp,git,github,discord&perline=5)](https://skillicons.dev)
+### 🧑 cqzrg
 
-## 📌 Projets
+**Languages & technologies:**
+- JavaScript
+- Python
+- TypeScript
+- C#
+- C++
+- Go
 
->- 🌐 [**Mon portfolio**](https://github.com/legentilbeta/portfolio)
->
->Mon site personnel, avec une carte de profil façon Discord, mes compétences et mes contacts. Fait en HTML, CSS et JavaScript.
+**Tools:**
 
-## 💬 Me soutenir
+[![cqzrg's Skills](https://skillicons.dev/icons?i=vscode,js,py,ts,cs,cpp,go,git,github,discord&perline=5)](https://skillicons.dev)
 
-- *Une petite ⭐ sur mes dépôts me fait toujours plaisir 😊*
-- *N'hésite pas à proposer des idées ou des améliorations sur mes projets 📈*
+## 📫 Contact
+
+- Discord (beta): **`legentilbeta`**
+- Discord (cqzrg): **`cqzrg`**
+- **GitHub Issues**: We check them regularly, but our replies might sometimes take a while.
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=legentilbeta&show_icons=true&theme=tokyonight&hide=issues)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=legentilbeta&layout=compact&theme=tokyonight)
+
+## 📌 Projects
+
+Most of our projects are developed collaboratively. Some projects may be primarily created by one of us.
+
+Whenever applicable, the project's README will specify who worked on it and give proper credits.
+
+## 💬 Support us
+
+- ⭐ Leaving a star on our repositories always makes us happy!
+- 💡 Feel free to suggest ideas, improvements or new features for our projects!
