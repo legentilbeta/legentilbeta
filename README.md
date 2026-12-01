@@ -47,9 +47,9 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=legentilbeta&show_icons=true&theme=tokyonight&hide=issues)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=legentilbeta&show_icons=true&theme=tokyonight&hide=issues)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=legentilbeta&layout=compact&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=legentilbeta&layout=compact&theme=tokyonight)
 
 ## 📌 Projects
 
